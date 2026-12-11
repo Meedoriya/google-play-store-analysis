@@ -1,0 +1,16 @@
+[project]
+name = "google-play-store-analysis"
+version = "0.1.0"
+description = "Exploratory analysis of Google Play Store apps with pandas"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+]
